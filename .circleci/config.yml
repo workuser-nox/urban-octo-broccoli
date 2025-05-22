@@ -1,0 +1,8 @@
+version: '2.1'
+orbs:
+  vuln-scan: zerothreat-ai/dast-scanner@0.0.2
+workflows:
+  zerothreat-security-scan:
+    jobs:
+      - vuln-scan/scan-job:
+          ZT_TOKEN: "MAZ6KC4L9156.MAZ6KC4L1380"
